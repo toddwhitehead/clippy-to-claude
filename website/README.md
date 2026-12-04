@@ -3,9 +3,9 @@
 Static web version of the DDD Brisbane talk by Todd Whitehead (Agile Insights).
 
 ## Hosting on GitHub Pages
-1. Push the contents of this folder to the root of a repo (or a `docs/` folder).
-2. Settings → Pages → Deploy from a branch → `main` / `(root)` (or `/docs`).
-3. Open `https://<user>.github.io/<repo>/`.
+1. In Settings → Pages, select GitHub Actions as the source.
+2. Push to `main` or run the "Deploy static content to Pages" workflow manually.
+3. Open the deployed Pages URL.
 
 ## Controls
 - `←` `→` / `Space` / swipe / click the slide edges: navigate
